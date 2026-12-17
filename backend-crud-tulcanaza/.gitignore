@@ -1,0 +1,12 @@
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+.pytest_cache/
+.venv
+node_modules
+media/
+
